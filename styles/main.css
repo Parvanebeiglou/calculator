@@ -173,7 +173,7 @@ header #close {
   background-image: var(--header-close-image);
 }
 header #close:hover {
-  background-color: yellow;
+  background-color: rgb(232, 2, 2);
 }
 header #close:active {
   background-color: rgb(188, 2, 2);
